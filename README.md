@@ -1,24 +1,22 @@
-# Skills Claude FR
+# Skills Claude en français pour les PME
 
-Modèles de skills Claude réutilisables en français, optimisés pour l'intégration dans Claude Code et l'Agent SDK.
+Trois skills prêts à l'emploi, chacun avec un exemple d'entrée et de sortie (données fictives).
 
-## 📋 Contenu
+| Skill | Usage |
+|---|---|
+| [devis](skills/devis/) | Devis chiffré à partir de notes |
+| [relance-client](skills/relance-client/) | Relance courtoise |
+| [compte-rendu-reunion](skills/compte-rendu-reunion/) | Décisions et actions à partir de notes |
 
-- **skills/** : Modèles de skills JSON prêts à déployer
-- **exemples/** : Exemples d'implémentation complets
-- **docs/** : Documentation technique et guides
+## Installation (Claude Code)
 
-## 🚀 Démarrage rapide
+```bash
+git clone https://github.com/franckparienti/skills-claude-fr
+mkdir -p ~/.claude/skills && cp -r skills-claude-fr/skills/* ~/.claude/skills/
+```
 
-1. Cloner ce dépôt
-2. Consulter les exemples dans `exemples/`
-3. Adapter les skills à vos besoins
-4. Déployer dans votre environnement Claude
+Relisez toujours le résultat avant de l'envoyer à un client.
 
-## 📄 Licence
+**English**: three French-language Claude skills for small businesses (quotes, follow-ups, meeting minutes), each with a sample input and output.
 
-MIT License - Voir [LICENSE](LICENSE)
-
----
-
-**En savoir plus** : [businessdigital.fr](https://businessdigital.fr)
+Licence MIT. Maintenu par [BusinessDigital.fr](https://businessdigital.fr). Mise à jour : 30 décembre 2026.
