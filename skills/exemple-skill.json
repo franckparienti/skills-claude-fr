@@ -1,0 +1,10 @@
+{
+  "name": "exemple-skill",
+  "description": "Skill exemple pour démonstration",
+  "version": "1.0.0",
+  "trigger": "exemple-trigger",
+  "implementation": {
+    "type": "javascript",
+    "entrypoint": "handler.js"
+  }
+}
